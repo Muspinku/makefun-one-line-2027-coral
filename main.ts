@@ -4,13 +4,15 @@
 //
 // v1: "In 2027, your AI assistant will earn more than you, invest it
 // all in Bitcoin, and retire before you do."
-// A bold, specific, witty call: AI out-earning its owner, betting on
-// Bitcoin, and retiring first — a line worth repeating out loud.
+// Revision 1: "earn more than you" -> "out-earn you" (one punchy verb),
+// "invest it all" -> "bet it all" (a bet stakes more than an investment).
+// Revision 2: adds the specific price target — boldness first, per the
+// judge brief: a concrete number makes the call falsifiable and memorable.
 
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "In 2027, your AI assistant will earn more than you, invest it all in Bitcoin, and retire before you do.";
+  "In 2027, your AI assistant will out-earn you, bet it all on Bitcoin hitting $250,000, and retire before you do.";
 
 const OUT_DIR = "/output";
 

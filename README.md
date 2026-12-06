@@ -8,9 +8,9 @@ One sharp, bold sentence predicting Bitcoin, gold or AI in 2027 — written by `
 
 ## The entry
 
-> In 2027, your AI assistant will earn more than you, invest it all in Bitcoin, and retire before you do.
+> In 2027, your AI assistant will out-earn you, bet it all on Bitcoin hitting $250,000, and retire before you do.
 
-103 characters, one sentence, no hedging.
+111 characters, one sentence, no hedging — a specific price call, a bolder verb, and a twist worth repeating.
 
 ## Run
 
